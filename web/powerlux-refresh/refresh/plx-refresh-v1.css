@@ -1,0 +1,80 @@
+/* PowerLux / Command UI. Scoped to a successfully recognized original hub. */
+#hub.plx-refresh-v1 {
+  --plx-ui-text: #f0f7fa;
+  --plx-ui-muted: #a7bbc5;
+  --plx-ui-line: rgba(116, 196, 224, .20);
+  --plx-ui-surface: rgba(4, 16, 23, .86);
+  --plx-ui-accent: #45d0f4;
+}
+#hub.plx-refresh-v1 .hub-shell { grid-template-columns: clamp(216px, 17.5vw, 260px) minmax(0, 1fr); grid-template-rows: 76px minmax(0, 1fr) 48px; }
+#hub.plx-refresh-v1 .hub-header { gap: 14px; padding-inline: clamp(16px, 2.2vw, 36px); }
+#hub.plx-refresh-v1 .hub-header .logo { width: clamp(168px, 15vw, 224px); max-width: 100%; }
+#hub.plx-refresh-v1 .side-menu { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 18px 13px 18px 19px; scrollbar-width: thin; }
+#hub.plx-refresh-v1 .menu-label { color: var(--plx-ui-muted); margin: 0 0 5px 10px; }
+#hub.plx-refresh-v1 .plx-refresh-group { padding: 15px 10px 6px; color: var(--plx-ui-muted); font: 700 10px/1.35 var(--fontD, Arial, sans-serif); letter-spacing: .13em; text-transform: uppercase; flex: 0 0 auto; }
+#hub.plx-refresh-v1 .nav-btn { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; height: auto; min-height: 40px; margin: 1px 0; padding: 9px 10px; color: #b6c9d2; font-size: 15px; letter-spacing: .035em; line-height: 1.15; text-align: left; border: 1px solid transparent; border-left: 2px solid transparent; }
+#hub.plx-refresh-v1 .nav-index { flex: 0 0 22px; width: 22px; color: #83a4b3; font-size: 10px; }
+#hub.plx-refresh-v1 .nav-btn:before, #hub.plx-refresh-v1 .nav-btn:after { display: none; }
+#hub.plx-refresh-v1 .nav-btn:hover { transform: none; background: rgba(35, 112, 145, .14); color: #fff; }
+#hub.plx-refresh-v1 .nav-btn.active { color: #fff; border-color: var(--plx-ui-line); border-left-color: var(--plx-ui-accent); background: linear-gradient(90deg, rgba(20, 133, 180, .24), rgba(7, 24, 34, .70)); box-shadow: none; text-shadow: none; }
+#hub.plx-refresh-v1 .nav-btn.active .nav-index { color: var(--plx-ui-accent); }
+#hub.plx-refresh-v1 .plx-refresh-link { display: flex; flex: 0 0 auto; align-items: center; min-height: 40px; margin: 1px 0; padding: 9px 10px 9px 40px; color: var(--plx-ui-accent); font: 800 15px/1.15 var(--fontD, Arial, sans-serif); text-transform: uppercase; text-decoration: none; border-left: 2px solid transparent; }
+#hub.plx-refresh-v1 .plx-refresh-link:hover { background: rgba(35, 112, 145, .14); color: #fff; }
+#hub.plx-refresh-v1 .plx-refresh-date { display: block; width: fit-content; max-width: 100%; margin-bottom: 10px; padding: 5px 8px; border: 1px solid var(--plx-ui-line); color: var(--plx-ui-muted); background: rgba(4, 16, 23, .86); font: 700 11px/1.3 Arial, sans-serif; letter-spacing: .035em; }
+#hub.plx-refresh-v1 .side-foot { margin-top: 20px; padding: 12px 10px; flex: 0 0 auto; color: var(--plx-ui-muted); }
+#hub.plx-refresh-v1 .content { min-width: 0; min-height: 0; height: auto; padding: clamp(24px, 3.8vw, 58px) clamp(24px, 4vw, 64px) 118px; overscroll-behavior-y: contain; }
+#hub.plx-refresh-v1 .panel { max-width: min(1120px, 100%); }
+#hub.plx-refresh-v1 .hero-title { margin: 16px 0 18px; max-width: min(800px, 100%); font-size: clamp(49px, 5.9vw, 100px); line-height: .96; letter-spacing: -.025em; overflow-wrap: break-word; }
+#hub.plx-refresh-v1 .lead { max-width: 660px; font-size: clamp(15px, 1.22vw, 18px); line-height: 1.65; color: var(--plx-ui-muted); }
+#hub.plx-refresh-v1 .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-block: 24px; }
+#hub.plx-refresh-v1 .action { width: auto; min-width: 0; min-height: 46px; padding: 11px 20px; font-size: 14px; letter-spacing: .055em; line-height: 1.2; }
+#hub.plx-refresh-v1 .action.primary { min-width: 164px; }
+#hub.plx-refresh-v1 .action.primary:after { font-size: 23px; margin-left: 12px; vertical-align: -1px; }
+#hub.plx-refresh-v1 .action:hover, #hub.plx-refresh-v1 .action:focus-visible { transform: none; }
+#hub.plx-refresh-v1 .section-title { font-size: clamp(37px, 4.1vw, 68px); line-height: 1.04; letter-spacing: -.01em; overflow-wrap: break-word; }
+#hub.plx-refresh-v1 .section-sub { max-width: 770px; color: var(--plx-ui-muted); font-size: 15px; line-height: 1.62; }
+#hub.plx-refresh-v1 .sport-tabs { max-width: 100%; margin-top: 20px; overflow-x: auto; scrollbar-width: thin; }
+#hub.plx-refresh-v1 .sport-tab { min-height: 42px; white-space: nowrap; color: var(--plx-ui-muted); }
+#hub.plx-refresh-v1 .sport-tab.active { color: #fff; }
+#hub.plx-refresh-v1 .cards, #hub.plx-refresh-v1 .partner-grid { gap: 14px; }
+#hub.plx-refresh-v1 .card, #hub.plx-refresh-v1 .partner-btn, #hub.plx-refresh-v1 .note { min-width: 0; border: 1px solid var(--plx-ui-line); background: linear-gradient(150deg, rgba(10, 28, 39, .92), var(--plx-ui-surface)); padding: clamp(16px, 2vw, 24px); clip-path: none; }
+#hub.plx-refresh-v1 .card h3, #hub.plx-refresh-v1 .partner-btn strong, #hub.plx-refresh-v1 .note h3 { font-size: clamp(20px, 2vw, 27px); line-height: 1.12; color: var(--plx-ui-text); overflow-wrap: anywhere; }
+#hub.plx-refresh-v1 .card p, #hub.plx-refresh-v1 .partner-btn span, #hub.plx-refresh-v1 .note p { color: var(--plx-ui-muted); font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+#hub.plx-refresh-v1 .plx-business-panel { margin-top: 30px; border-top: 1px solid var(--plx-ui-line); padding-top: 24px; }
+#hub.plx-refresh-v1 .plx-business-panel .section-title { font-size: clamp(32px, 3.5vw, 52px); }
+#hub.plx-refresh-v1 .search { min-width: 0; max-width: 100%; min-height: 44px; font-size: 16px; }
+#hub.plx-refresh-v1 :is(button, a, input, textarea, select, [role="button"]):focus-visible { outline: 2px solid #d5f7ff; outline-offset: 3px; }
+#hub.plx-refresh-v1 .action:focus-visible { box-shadow: inset 0 0 0 2px #d5f7ff; }
+#hub.plx-refresh-v1 .hub-footer { color: #91aebc; }
+html.plx-refresh-ready #briefing .brief-title { font-size: clamp(48px, 7.1vw, 122px); line-height: .96; letter-spacing: -.03em; overflow-wrap: break-word; }
+html.plx-refresh-ready #briefing .brief-summary { max-width: 690px; line-height: 1.55; }
+html.plx-refresh-ready #briefing .action { min-height: 48px; }
+/* The original globe-stage, #globe canvas, Radar, player, and map styles are intentionally untouched. */
+@media (max-width: 900px) {
+  #hub.plx-refresh-v1 .hub-shell { grid-template-columns: minmax(0, 1fr); grid-template-rows: 68px minmax(0, 1fr) calc(66px + env(safe-area-inset-bottom, 0px)); }
+  #hub.plx-refresh-v1 .hub-header { gap: 8px; padding-inline: 14px; }
+  #hub.plx-refresh-v1 .hub-header .logo { width: min(160px, 37vw); }
+  #hub.plx-refresh-v1 .plx-header-account { margin-left: auto; margin-right: 0; max-width: min(125px, 31vw); }
+  #hub.plx-refresh-v1 .mobile-menu-btn { margin-left: 0; flex: 0 0 44px; min-height: 44px; }
+  #hub.plx-refresh-v1 .side-menu { top: 68px; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); width: min(86vw, 340px); padding: 12px 15px 18px; }
+  #hub.plx-refresh-v1 .nav-btn, #hub.plx-refresh-v1 .plx-refresh-link { min-height: 44px; }
+  #hub.plx-refresh-v1 .content { padding: 24px clamp(16px, 4vw, 30px) 160px; }
+  #hub.plx-refresh-v1 .hero-title { margin-top: clamp(32px, 11svh, 96px); font-size: clamp(42px, 9.4vw, 78px); }
+  #hub.plx-refresh-v1 .mobile-nav { height: calc(66px + env(safe-area-inset-bottom, 0px)); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  #hub.plx-refresh-v1 .mnav { min-width: 0; padding-inline: 2px; font-size: clamp(10px, 2.6vw, 14px); }
+  #hub.plx-refresh-v1 .music-dock { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+  #hub.plx-refresh-v1 .cards, #hub.plx-refresh-v1 .partner-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  #hub.plx-refresh-v1 .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #hub.plx-refresh-v1 .hero-actions .action { width: 100%; min-width: 0; padding-inline: 10px; }
+  #hub.plx-refresh-v1 .hero-actions .action.primary { grid-column: 1 / -1; }
+  #hub.plx-refresh-v1 .section-title { font-size: clamp(35px, 9vw, 50px); }
+  html.plx-refresh-ready #briefing .brief-title { font-size: clamp(43px, 10.5vw, 67px); }
+}
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 600px) {
+  #hub.plx-refresh-v1 .hero-title { margin-top: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #hub.plx-refresh-v1 .nav-btn, #hub.plx-refresh-v1 .action, #hub.plx-refresh-v1 .side-menu, #hub.plx-refresh-v1 .panel { transition: none; animation: none; }
+}
