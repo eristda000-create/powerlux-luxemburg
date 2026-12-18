@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'powertv/**'
+      - 'tests/powertv-event-lifecycle.test.cjs'
       - 'scripts/central_vercel_release.ps1'
       - 'scripts/central_local_agent_team.ps1'
       - 'scripts/test-powertv-vercel-release.ps1'
@@ -21,6 +22,12 @@ jobs:
       - name: Validate exact PowerTV release source and bounded Vercel capability
         shell: pwsh
         run: ./scripts/test-powertv-vercel-release.ps1
+      - name: Test PowerTV event lifecycle and privacy boundary
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check powertv/ptv-executive.js
+          node --test tests/powertv-event-lifecycle.test.cjs
       - name: Validate EVW static growth surfaces
         shell: bash
         run: |
